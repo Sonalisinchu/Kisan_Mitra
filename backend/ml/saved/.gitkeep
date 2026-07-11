@@ -1,0 +1,5 @@
+# This directory will contain trained ML models
+# Add the following files after training:
+# - crop_model.pkl (Random Forest for crop recommendation)
+# - pest_model.tflite (CNN for pest/disease detection)
+# - price_model.h5 (LSTM for price forecasting)

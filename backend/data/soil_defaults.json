@@ -1,0 +1,308 @@
+{
+  "source": "Soil Health Card Portal (soilhealth.dac.gov.in)",
+  "note": "District-wise average values from publicly available Soil Health Card reports. For precise recommendations, farmers should get soil testing done.",
+  "last_updated": "2026-06-16",
+  "state": "Karnataka",
+  "districts": [
+    {
+      "state": "Karnataka",
+      "district": "Bangalore Urban",
+      "avg_N": 240,
+      "avg_P": 45,
+      "avg_K": 195,
+      "avg_pH": 6.8,
+      "soil_type": "Red Sandy Loam",
+      "notes": "Suitable for vegetables, flowers, and millets"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Bangalore Rural",
+      "avg_N": 235,
+      "avg_P": 42,
+      "avg_K": 188,
+      "avg_pH": 6.9,
+      "soil_type": "Red Sandy Loam",
+      "notes": "Suitable for ragi, vegetables, and sericulture"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Mysuru",
+      "avg_N": 280,
+      "avg_P": 55,
+      "avg_K": 210,
+      "avg_pH": 6.5,
+      "soil_type": "Red Loamy",
+      "notes": "Suitable for paddy, sugarcane, and vegetables"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Mandya",
+      "avg_N": 290,
+      "avg_P": 58,
+      "avg_K": 220,
+      "avg_pH": 6.7,
+      "soil_type": "Red Loamy",
+      "notes": "Suitable for sugarcane, paddy, and ragi"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Hassan",
+      "avg_N": 265,
+      "avg_P": 50,
+      "avg_K": 205,
+      "avg_pH": 6.4,
+      "soil_type": "Laterite and Red Loamy",
+      "notes": "Suitable for coffee, arecanut, paddy, and ragi"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Tumakuru",
+      "avg_N": 225,
+      "avg_P": 40,
+      "avg_K": 180,
+      "avg_pH": 7.0,
+      "soil_type": "Red Sandy Loam",
+      "notes": "Suitable for ragi, groundnut, and coconut"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Chitradurga",
+      "avg_N": 210,
+      "avg_P": 35,
+      "avg_K": 170,
+      "avg_pH": 7.2,
+      "soil_type": "Red Sandy",
+      "notes": "Suitable for jowar, groundnut, and cotton"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Davangere",
+      "avg_N": 230,
+      "avg_P": 38,
+      "avg_K": 175,
+      "avg_pH": 7.1,
+      "soil_type": "Black and Red",
+      "notes": "Suitable for cotton, jowar, and maize"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Shivamogga",
+      "avg_N": 270,
+      "avg_P": 52,
+      "avg_K": 215,
+      "avg_pH": 6.3,
+      "soil_type": "Laterite and Red Loamy",
+      "notes": "Suitable for arecanut, paddy, and ragi"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Belagavi",
+      "avg_N": 255,
+      "avg_P": 48,
+      "avg_K": 200,
+      "avg_pH": 6.8,
+      "soil_type": "Black and Red",
+      "notes": "Suitable for sugarcane, jowar, and groundnut"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Bagalkot",
+      "avg_N": 220,
+      "avg_P": 36,
+      "avg_K": 165,
+      "avg_pH": 7.5,
+      "soil_type": "Black",
+      "notes": "Suitable for jowar, cotton, and pulses"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Vijayapura",
+      "avg_N": 215,
+      "avg_P": 34,
+      "avg_K": 160,
+      "avg_pH": 7.6,
+      "soil_type": "Black",
+      "notes": "Suitable for jowar, cotton, and groundnut"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Kalaburagi",
+      "avg_N": 205,
+      "avg_P": 32,
+      "avg_K": 155,
+      "avg_pH": 7.8,
+      "soil_type": "Black",
+      "notes": "Suitable for jowar, cotton, and tur"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Raichur",
+      "avg_N": 200,
+      "avg_P": 30,
+      "avg_K": 150,
+      "avg_pH": 7.9,
+      "soil_type": "Black and Red",
+      "notes": "Suitable for cotton, paddy, and jowar"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Ballari",
+      "avg_N": 195,
+      "avg_P": 28,
+      "avg_K": 145,
+      "avg_pH": 8.0,
+      "soil_type": "Red Sandy",
+      "notes": "Suitable for groundnut, cotton, and pulses"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Koppal",
+      "avg_N": 208,
+      "avg_P": 33,
+      "avg_K": 158,
+      "avg_pH": 7.7,
+      "soil_type": "Black",
+      "notes": "Suitable for cotton, jowar, and maize"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Dharwad",
+      "avg_N": 245,
+      "avg_P": 46,
+      "avg_K": 192,
+      "avg_pH": 6.9,
+      "soil_type": "Black and Red",
+      "notes": "Suitable for cotton, vegetables, and maize"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Uttara Kannada",
+      "avg_N": 275,
+      "avg_P": 54,
+      "avg_K": 218,
+      "avg_pH": 6.2,
+      "soil_type": "Laterite and Coastal Alluvial",
+      "notes": "Suitable for paddy, coconut, and spices"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Haveri",
+      "avg_N": 228,
+      "avg_P": 39,
+      "avg_K": 178,
+      "avg_pH": 7.0,
+      "soil_type": "Black and Red",
+      "notes": "Suitable for cotton, chilli, and maize"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Gadag",
+      "avg_N": 218,
+      "avg_P": 37,
+      "avg_K": 172,
+      "avg_pH": 7.3,
+      "soil_type": "Black",
+      "notes": "Suitable for cotton, jowar, and groundnut"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Udupi",
+      "avg_N": 285,
+      "avg_P": 56,
+      "avg_K": 225,
+      "avg_pH": 6.1,
+      "soil_type": "Laterite and Coastal Alluvial",
+      "notes": "Suitable for paddy, coconut, and arecanut"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Dakshina Kannada",
+      "avg_N": 288,
+      "avg_P": 57,
+      "avg_K": 228,
+      "avg_pH": 6.0,
+      "soil_type": "Laterite and Coastal Alluvial",
+      "notes": "Suitable for paddy, coconut, and arecanut"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Chikkamagaluru",
+      "avg_N": 272,
+      "avg_P": 53,
+      "avg_K": 212,
+      "avg_pH": 6.3,
+      "soil_type": "Laterite and Red Loamy",
+      "notes": "Suitable for coffee, paddy, and arecanut"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Kodagu",
+      "avg_N": 295,
+      "avg_P": 60,
+      "avg_K": 230,
+      "avg_pH": 5.9,
+      "soil_type": "Laterite",
+      "notes": "Suitable for coffee, pepper, and cardamom"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Chamarajanagar",
+      "avg_N": 250,
+      "avg_P": 47,
+      "avg_K": 198,
+      "avg_pH": 6.6,
+      "soil_type": "Red Loamy",
+      "notes": "Suitable for ragi, sugarcane, and vegetables"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Kolar",
+      "avg_N": 232,
+      "avg_P": 41,
+      "avg_K": 185,
+      "avg_pH": 6.8,
+      "soil_type": "Red Sandy Loam",
+      "notes": "Suitable for ragi, groundnut, and sericulture"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Chikkaballapur",
+      "avg_N": 238,
+      "avg_P": 43,
+      "avg_K": 190,
+      "avg_pH": 6.9,
+      "soil_type": "Red Sandy Loam",
+      "notes": "Suitable for ragi, tomato, and grapes"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Ramanagara",
+      "avg_N": 242,
+      "avg_P": 44,
+      "avg_K": 193,
+      "avg_pH": 6.7,
+      "soil_type": "Red Sandy Loam",
+      "notes": "Suitable for ragi, vegetables, and sericulture"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Yadgir",
+      "avg_N": 198,
+      "avg_P": 29,
+      "avg_K": 148,
+      "avg_pH": 8.1,
+      "soil_type": "Black",
+      "notes": "Suitable for cotton, tur, and jowar"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Bidar",
+      "avg_N": 212,
+      "avg_P": 35,
+      "avg_K": 162,
+      "avg_pH": 7.4,
+      "soil_type": "Black",
+      "notes": "Suitable for jowar, tur, and cotton"
+    }
+  ]
+}

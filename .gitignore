@@ -1,0 +1,67 @@
+# ========================
+# Root-level .gitignore
+# ========================
+
+# Environment variables (NEVER commit secrets)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+build/
+dist/
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Node
+node_modules/
+
+# Build output
+Kisan_Mitra/dist/
+Kisan_Mitra/dist-ssr/
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# ML models (large files)
+backend/ml/saved/*.pkl
+backend/ml/saved/*.h5
+backend/ml/saved/*.tflite
+backend/ml/saved/*.pt
+
+# Vosk speech recognition models (large binary files)
+Kisan_Mitra/public/models/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary
+*.tmp
+*.bak
